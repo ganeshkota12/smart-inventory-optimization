@@ -55,7 +55,9 @@ An interactive dashboard built using Streamlit where users can:
 ---
 
 ## 📸 Demo
-(Add your screenshot here after upload)
+## 📸 Demo
+
+![Dashboard Preview](dashboard.png)
 
 ---
 
